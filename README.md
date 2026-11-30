@@ -25,9 +25,11 @@ A curated list of software, services, and resources to detect AI content
 
 - [AI Content Detector] - A List of AI Content Detectors Services
 - [Mydentify AI Watermark Detector] - Free browser checker for observable Unicode artifacts and style signals in Claude text; it does not prove authorship or a private statistical watermark.
+- [AssetFeed AI Detector] - Free browser check that estimates how much of an English text reads as AI-written, with per-segment scores. The result is a probabilistic estimate, not proof.
 
 [AI Content Detector]: https://github.com/ai-detected/ai-content-detectors
 [Mydentify AI Watermark Detector]: https://mydentify.com/tools/ai-watermark-detector
+[AssetFeed AI Detector]: https://assetfeed.com/ai-content-detector
 
 ## Image
 
